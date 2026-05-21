@@ -163,7 +163,7 @@ ai-weather-intelligence-platform/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/vyawaha/ai-weather-intelligence-platform.git
+git clone https://github.com/pratiksutar841/SkyCast-AI-Weather-Intelligence-Platform.git
 ```
 
 ---
