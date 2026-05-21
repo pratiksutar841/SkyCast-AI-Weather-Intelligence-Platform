@@ -1,0 +1,39 @@
+{% extends 'weather_app/base.html' %}
+
+{% block content %}
+<div class="row gy-4">
+    <div class="col-12">
+        <div class="card glass-card shadow-sm">
+            <div class="card-body">
+                <h1 class="display-6">Forecast Dashboard</h1>
+                <p class="text-muted">Monitor multiple cities and view AI-powered weather analytics in a modern
+                    dashboard.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card glass-card border-success shadow-sm p-4">
+            <h5>Temperature Analytics</h5>
+            <p>7-day trend lines, averages, and heatwave detection.</p>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card glass-card border-info shadow-sm p-4">
+            <h5>Humidity & Rain</h5>
+            <p>Rain probability graphs and humidity charts for climate tracking.</p>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card glass-card border-warning shadow-sm p-4">
+            <h5>Smart Alerts</h5>
+            <p>Heatwave warnings, heavy rain risks, and severe weather recommendations.</p>
+        </div>
+    </div>
+    <div class="col-xl-3 col-md-6">
+        <div class="card glass-card border-primary shadow-sm p-4">
+            <h5>Report Generation</h5>
+            <p>Auto-generated TXT, JSON data, and forecast summaries.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
