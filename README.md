@@ -491,14 +491,14 @@ portfolio-project
 # ⭐ GitHub Repository
 
 ```bash
-https://github.com/vyawaha/ai-weather-intelligence-platform
+https://github.com/pratiksutar841/SkyCast-AI-Weather-Intelligence-Platform.git
 ```
 
 ---
 
 # 👨‍💻 Developer
 
-Developed by Muktai Vyawahare
+Developed by Pratik Sutar
 
 ---
 
